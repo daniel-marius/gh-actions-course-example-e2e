@@ -1,0 +1,24 @@
+{
+  "name": "gh-actions-course-example-e2e",
+  "version": "1.0.0",
+  "description": "Example repo for reusable workflows with Cypress standard setup",
+  "main": "index.js",
+  "scripts": {
+    "test:e2e": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daniel-marius/gh-actions-course-example-e2e.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/daniel-marius/gh-actions-course-example-e2e/issues"
+  },
+  "homepage": "https://github.com/daniel-marius/gh-actions-course-example-e2e#readme",
+  "devDependencies": {
+    "cypress": "14.0.0"
+  }
+}
