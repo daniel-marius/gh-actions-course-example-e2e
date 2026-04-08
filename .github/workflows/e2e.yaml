@@ -15,6 +15,9 @@ jobs:
         steps:
             - name: Checkout code
               uses: actions/checkout@v4
+              with:
+                repository: daniel-marius/gh-actions-course-example-e2e
+                ref: main
             - name: Setup node
               uses: actions/checkout@v4
               with:
