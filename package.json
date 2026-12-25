@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/daniel-marius/gh-actions-course-example-e2e#readme",
   "devDependencies": {
-    "cypress": "14.0.0"
+    "cypress": "16.7.0"
   }
 }
